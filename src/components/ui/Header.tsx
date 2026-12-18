@@ -39,21 +39,16 @@ export default function Header() {
       <nav className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-3 group">
-            <motion.div
-              whileHover={{ scale: 1.05 }}
-              transition={{ duration: 0.3 }}
-              className={`relative w-40 md:w-48 h-10 md:h-12 rounded-lg px-2 py-1.5 ${
-                isScrolled ? "bg-white" : "bg-white/95"
-              }`}
-            >
-              <Image
-                src="/images/rkp-logo-design.png"
-                alt="RKP Associates - Chartered Accountants"
-                fill
-                className="object-contain"
-                priority
-              />
+          <Link href="/" className="flex items-center group" aria-label="RKP Associates home">
+            <motion.div whileHover={{ scale: 1.03 }} transition={{ duration: 0.3 }}
+              className="hidden sm:block relative w-40 h-[72px] md:w-48 md:h-[84px] rounded-lg bg-white p-1 shadow-sm">
+              <Image src="/rkp-brand-horizontal.webp" alt="RKP Associates — Chartered Accountants"
+                fill sizes="(max-width: 768px) 160px, 192px" className="object-contain" priority />
+            </motion.div>
+            <motion.div whileHover={{ scale: 1.03 }} transition={{ duration: 0.3 }}
+              className="sm:hidden relative w-12 h-12 rounded-lg bg-white p-1 shadow-sm">
+              <Image src="/ca-india-vertical.webp" alt="CA India"
+                fill sizes="48px" className="object-contain" priority />
             </motion.div>
           </Link>
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Building2, Phone, Mail, MapPin, Globe, Share2 } from "lucide-react";
+import Image from "next/image";
+import { Phone, Mail, MapPin, Globe, Share2 } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,15 +11,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <div>
-            <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-primary-600 rounded-lg flex items-center justify-center">
-                <Building2 className="w-7 h-7 text-white" />
-              </div>
-              <div>
-                <h3 className="text-xl font-bold">RKP Associates</h3>
-                <p className="text-sm text-secondary-400">Since 1986</p>
-              </div>
+            <div className="flex items-center gap-3 mb-6">
+              <Image src="/rkp-brand-horizontal.webp" alt="RKP Associates — Chartered Accountants"
+                width={502} height={228} className="w-48 h-auto rounded-lg bg-white p-1" />
+              <Image src="/ca-india-vertical.webp" alt="CA India"
+                width={676} height={632} className="w-12 h-auto rounded-lg bg-white p-1" />
             </div>
+            <p className="text-sm text-secondary-400 mb-6">Since 1986</p>
             <p className="text-secondary-400 mb-6">
               Empowering Growth Through Expert Financial Solutions. Your trusted
               partner in navigating complex financial landscapes.

@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     "India",
   ],
   authors: [{ name: "RKP Associates" }],
+  icons: { icon: "/ca-india-vertical.webp", apple: "/ca-india-vertical.webp", shortcut: "/ca-india-vertical.webp" },
   openGraph: {
     title: "RKP Associates - Assurance Taxation Consultancy",
     description: "Empowering Growth Through Expert Financial Solutions",
